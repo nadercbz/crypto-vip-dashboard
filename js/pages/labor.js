@@ -1,5 +1,5 @@
-import { esc } from '../core/fmt.js?v=202611121233';
-import { card, pageHead, chip, seg, empty, icon, hydrate } from '../core/ui.js?v=202611121233';
+import { esc } from '../core/fmt.js?v=202611291816';
+import { card, pageHead, chip, seg, empty, icon, hydrate } from '../core/ui.js?v=202611291816';
 
 let horizont = '7';
 let verlaufB = 'momentum';

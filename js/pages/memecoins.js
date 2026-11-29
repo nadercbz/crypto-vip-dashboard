@@ -1,6 +1,6 @@
-import { D } from '../core/data.js?v=202611121233';
-import { esc } from '../core/fmt.js?v=202611121233';
-import { card, pageHead, seg, chip, empty, icon, icons } from '../core/ui.js?v=202611121233';
+import { D } from '../core/data.js?v=202611291816';
+import { esc } from '../core/fmt.js?v=202611291816';
+import { card, pageHead, seg, chip, empty, icon, icons } from '../core/ui.js?v=202611291816';
 
 const state = { seite: 'long', chain: 'alle', sort: 'score' };
 
