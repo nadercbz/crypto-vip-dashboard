@@ -1,7 +1,7 @@
-import { gegenText } from '../core/kaufbalken.js?v=202611291816';
-import { D } from '../core/data.js?v=202611291816';
-import { esc, fBig, fPct, cls } from '../core/fmt.js?v=202611291816';
-import { card, pageHead, seg, chip, empty, icon, bar, coinImg, hydrate } from '../core/ui.js?v=202611291816';
+import { gegenText } from '../core/kaufbalken.js?v=202611300208';
+import { D } from '../core/data.js?v=202611300208';
+import { esc, fBig, fPct, cls } from '../core/fmt.js?v=202611300208';
+import { card, pageHead, seg, chip, empty, icon, bar, coinImg, hydrate } from '../core/ui.js?v=202611300208';
 
 const st = { tier: 'low', offen: new Set(), sort: 'score' };
 const STATUS = {

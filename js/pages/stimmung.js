@@ -1,6 +1,6 @@
-import { D, proxy } from '../core/data.js?v=202611291816';
-import { esc, fNum, fBig, fUsd } from '../core/fmt.js?v=202611291816';
-import { card, pageHead, ring, empty, hydrate, seg, sparkline, icons } from '../core/ui.js?v=202611291816';
+import { D, proxy } from '../core/data.js?v=202611300208';
+import { esc, fNum, fBig, fUsd } from '../core/fmt.js?v=202611300208';
+import { card, pageHead, ring, empty, hydrate, seg, sparkline, icons } from '../core/ui.js?v=202611300208';
 
 let FNG = null;        // { history: [{t, v}], current, quelle }
 let BTC_HIST = null;   // [{t, p}]

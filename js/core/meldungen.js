@@ -1,6 +1,6 @@
-import { D, coin, watch, store } from './data.js?v=202611291816';
-import { esc, fPct, ago } from './fmt.js?v=202611291816';
-import { icon, icons } from './ui.js?v=202611291816';
+import { D, coin, watch, store } from './data.js?v=202611300208';
+import { esc, fPct, ago } from './fmt.js?v=202611300208';
+import { icon, icons } from './ui.js?v=202611300208';
 
 const GELESEN = 'cb2_meldungen_gelesen';
 const $ = id => document.getElementById(id);

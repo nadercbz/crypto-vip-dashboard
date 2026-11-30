@@ -1,6 +1,6 @@
-import { D } from '../core/data.js?v=202611291816';
-import { esc, fPct, fBig, cls } from '../core/fmt.js?v=202611291816';
-import { pageHead, seg, sparkline, bar, empty, icon, icons, laden } from '../core/ui.js?v=202611291816';
+import { D } from '../core/data.js?v=202611300208';
+import { esc, fPct, fBig, cls } from '../core/fmt.js?v=202611300208';
+import { pageHead, seg, sparkline, bar, empty, icon, icons, laden } from '../core/ui.js?v=202611300208';
 
 const META = {
     AI:       { icon: 'bot',            blurb: 'Artificial Intelligence & Agents' },

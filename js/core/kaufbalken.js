@@ -1,7 +1,7 @@
-import { coin } from './data.js?v=202611291816';
-import { esc, fUsd, fNum, fPct } from './fmt.js?v=202611291816';
-import { aufbereich } from './coin.js?v=202611291816';
-import { berechneTA } from './auto_ta.js?v=202611291816';
+import { coin } from './data.js?v=202611300208';
+import { esc, fUsd, fNum, fPct } from './fmt.js?v=202611300208';
+import { aufbereich } from './coin.js?v=202611300208';
+import { berechneTA } from './auto_ta.js?v=202611300208';
 
 const ZB = 36;   // Breite der Zone auf der Leiste in Prozent
 export const GEGEN = {

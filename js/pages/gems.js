@@ -1,6 +1,6 @@
-import { D } from '../core/data.js?v=202611291816';
-import { esc, fBig } from '../core/fmt.js?v=202611291816';
-import { card, pageHead, sparkFor, bar, coinImg, chip, seg, empty, icon, hydrate } from '../core/ui.js?v=202611291816';
+import { D } from '../core/data.js?v=202611300208';
+import { esc, fBig } from '../core/fmt.js?v=202611300208';
+import { card, pageHead, sparkFor, bar, coinImg, chip, seg, empty, icon, hydrate } from '../core/ui.js?v=202611300208';
 
 let gemTier = 'micro';   // aktiver Tab
 
